@@ -1,0 +1,106 @@
+/* ===== RESET ===== */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    margin: 0;
+    background: #020617;
+    font-family: system-ui, -apple-system, BlinkMacSystemFont, sans-serif;
+    color: #e5e7eb;
+}
+
+/* ===== APP LAYOUT ===== */
+.app {
+    display: flex;
+    height: 100vh;
+    width: 100vw;
+}
+
+/* ===== MAP BOARD ===== */
+.board {
+    position: relative;
+    flex: 1;
+    overflow: auto;
+    background: #0f172a;
+    border-right: 3px solid #1e293b;
+}
+
+/* Map image at ACTUAL SIZE (no scaling) */
+#map {
+    display: block;
+    image-rendering: pixelated;
+}
+
+/* ===== MARKERS ===== */
+.marker {
+    position: absolute;
+    width: 22px;              /* BIG */
+    height: 22px;
+    border-radius: 50%;
+    transform: translate(-50%, -50%);
+    cursor: pointer;
+    border: 3px solid #020617;
+    transition: transform 0.15s ease, box-shadow 0.15s ease;
+}
+
+/* Towns - RED */
+.marker.town {
+    background-color: #ef4444;
+    box-shadow: 0 0 12px rgba(239, 68, 68, 0.9);
+}
+
+/* Minor Places - BLUE */
+.marker.minor {
+    background-color: #3b82f6;
+    box-shadow: 0 0 12px rgba(59, 130, 246, 0.9);
+}
+
+/* Hover effect */
+.marker:hover {
+    transform: translate(-50%, -50%) scale(1.25);
+}
+
+/* ===== RIGHT INFO PANEL ===== */
+.info-panel {
+    width: 380px;
+    padding: 18px;
+    background: #020617;
+    border-left: 3px solid #1e293b;
+    overflow-y: auto;
+}
+
+.info-panel h2 {
+    margin: 0 0 10px;
+    font-size: 57px;
+    color: #38bdf8;
+}
+.info-panel {
+    width: 638px;
+    padding: 18px;
+    background: #020617;
+    border-left: 3px solid #1e293b;
+    overflow-y: auto;
+}
+
+/* ===== SCROLLBAR STYLING ===== */
+.board::-webkit-scrollbar,
+.info-panel::-webkit-scrollbar {
+    width: 8px;
+}
+
+.board::-webkit-scrollbar-track,
+.info-panel::-webkit-scrollbar-track {
+    background: #020617;
+}
+
+.board::-webkit-scrollbar-thumb,
+.info-panel::-webkit-scrollbar-thumb {
+    background: #1e293b;
+    border-radius: 4px;
+}
+
+.board::-webkit-scrollbar-thumb:hover,
+.info-panel::-webkit-scrollbar-thumb:hover {
+    background: #334155;
+}

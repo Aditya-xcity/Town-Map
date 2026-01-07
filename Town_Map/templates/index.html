@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>Kanto Region Map</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<div class="app">
+
+    <!-- MAP BOARD -->
+    <div class="board">
+        <img src="{{ url_for('static', filename='map.png') }}" id="map">
+
+        {% for t in towns %}
+        <div class="marker town"
+             data-name="{{ t.name }}"
+             data-desc="{{ descriptions.get(t.name, 'No description available.') }}"
+             style="left: {{ t.x }}px; top: {{ t.y }}px;">
+        </div>
+        {% endfor %}
+
+        {% for p in minor_places %}
+        <div class="marker minor"
+             data-name="{{ p.name }}"
+             data-desc="Minor location in the Kanto region."
+             style="left: {{ p.x }}px; top: {{ p.y }}px;">
+        </div>
+        {% endfor %}
+    </div>
+
+    <!-- RIGHT INFO PANEL -->
+    <div class="info-panel">
+        <h2 id="info-title">Hover a location</h2>
+        <p id="info-desc">
+            Move your mouse over a city or place on the map to see details here.
+        </p>
+    </div>
+
+</div>
+
+<script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>

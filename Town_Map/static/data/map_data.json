@@ -1,0 +1,126 @@
+{
+    "towns": [
+        {
+            "name": "Cinnabar Island",
+            "x": 540,
+            "y": 978
+        },
+        {
+            "name": "Pallet Town",
+            "x": 539,
+            "y": 802
+        },
+        {
+            "name": "Viridian City",
+            "x": 539,
+            "y": 631
+        },
+        {
+            "name": "Pewter City",
+            "x": 537,
+            "y": 407
+        },
+        {
+            "name": "Indigo Plateau",
+            "x": 419,
+            "y": 348
+        },
+        {
+            "name": "Celadon City",
+            "x": 934,
+            "y": 520
+        },
+        {
+            "name": "Saffron City",
+            "x": 1102,
+            "y": 518
+        },
+        {
+            "name": "Cerulean City",
+            "x": 1102,
+            "y": 349
+        },
+        {
+            "name": "Lavender Town",
+            "x": 1330,
+            "y": 515
+        },
+        {
+            "name": "Vermilion City",
+            "x": 1109,
+            "y": 690
+        },
+        {
+            "name": "Fuchsia City",
+            "x": 988,
+            "y": 857
+        }
+    ],
+    "minor_places": [
+        {
+            "name": "Cinnabar Island",
+            "x": 540,
+            "y": 976
+        },
+        {
+            "name": "Pokémon Mansion",
+            "x": 557,
+            "y": 987
+        },
+        {
+            "name": "Victory Road",
+            "x": 421,
+            "y": 405
+        },
+        {
+            "name": "Mt. Moon",
+            "x": 824,
+            "y": 353
+        },
+        {
+            "name": "Cerulean Cave",
+            "x": 1124,
+            "y": 366
+        },
+        {
+            "name": "Rock Tunnel",
+            "x": 1330,
+            "y": 346
+        },
+        {
+            "name": "Power Plant",
+            "x": 1332,
+            "y": 410
+        },
+        {
+            "name": "Pokémon Tower",
+            "x": 1339,
+            "y": 531
+        },
+        {
+            "name": "Diglett's Cave Entry",
+            "x": 1156,
+            "y": 695
+        },
+        {
+            "name": "Safari Zone",
+            "x": 1010,
+            "y": 874
+        },
+        {
+            "name": "Seafoam Island",
+            "x": 765,
+            "y": 963
+        },
+        {
+            "name": "Diglett's Cave Exit",
+            "x": 541,
+            "y": 461
+        },
+        {
+            "name": "Viridian Forest",
+            "x": 541,
+            "y": 514
+        }
+    ]
+}
