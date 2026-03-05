@@ -96,7 +96,7 @@ Town_Map/
 
 - **Name**: ADITYA BHARDWAJ
 - **Section**: D2
-- **Roll No**: 08
+- **Roll No**: 07
 - **Course**: B TECH
 - **Branch**: CSE
 
