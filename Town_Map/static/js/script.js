@@ -1,35 +1,28 @@
-const infoBox = document.getElementById("info-box");
-const infoTitle = document.getElementById("info-title");
-const infoDesc = document.getElementById("info-desc");
+document.addEventListener("DOMContentLoaded", () => {
+    const title = document.getElementById("info-title");
+    const desc = document.getElementById("info-desc");
+    const infoImage = document.getElementById("info-image");
 
-document.querySelectorAll(".marker").forEach(marker => {
+    document.querySelectorAll(".marker").forEach(marker => {
 
-    marker.addEventListener("mouseenter", () => {
-        infoBox.style.display = "block";
-        infoTitle.textContent = marker.dataset.name;
-        infoDesc.textContent = marker.dataset.desc;
+        marker.addEventListener("mouseenter", () => {
+            title.textContent = marker.dataset.name;
+            desc.textContent = marker.dataset.desc;
+            
+            // Determine folder based on marker type (town = Major, minor = Minor)
+            const folder = marker.classList.contains("town") ? "Major" : "Minor";
+            // Remove spaces to match renamed files
+            const filename = marker.dataset.name.replace(/ /g, '') + '.png';
+            const imagePath = `/Images/${folder}/${filename}`;
+            infoImage.src = imagePath;
+            infoImage.alt = marker.dataset.name;
+            infoImage.style.display = 'block';
+            
+            // Hide image if it fails to load
+            infoImage.onerror = () => {
+                infoImage.style.display = 'none';
+            };
+        });
+
     });
-
-    marker.addEventListener("mousemove", (e) => {
-        infoBox.style.left = e.pageX + 15 + "px";
-        infoBox.style.top = e.pageY + 15 + "px";
-    });
-
-    marker.addEventListener("mouseleave", () => {
-        infoBox.style.display = "none";
-    });
-
-});
-
-
-const title = document.getElementById("info-title");
-const desc = document.getElementById("info-desc");
-
-document.querySelectorAll(".marker").forEach(marker => {
-
-    marker.addEventListener("mouseenter", () => {
-        title.textContent = marker.dataset.name;
-        desc.textContent = marker.dataset.desc;
-    });
-
 });

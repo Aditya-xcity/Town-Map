@@ -4,6 +4,9 @@
     <meta charset="UTF-8">
     <title>Kanto Region Map</title>
 
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 </head>
 
@@ -26,7 +29,7 @@
         {% for p in minor_places %}
         <div class="marker minor"
              data-name="{{ p.name }}"
-             data-desc="Minor location in the Kanto region."
+             data-desc="{{ descriptions.get(p.name, 'Minor location in the Kanto region.') }}"
              style="left: {{ p.x }}px; top: {{ p.y }}px;">
         </div>
         {% endfor %}
@@ -34,6 +37,7 @@
 
     <!-- RIGHT INFO PANEL -->
     <div class="info-panel">
+        <img id="info-image" src="" alt="" style="display: none;">
         <h2 id="info-title">Hover a location</h2>
         <p id="info-desc">
             Move your mouse over a city or place on the map to see details here.

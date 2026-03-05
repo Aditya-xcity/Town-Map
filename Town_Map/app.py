@@ -5,11 +5,19 @@
 # Course – B TECH
 # Branch – CSE
 
-from flask import Flask, render_template
+from flask import Flask, render_template, send_from_directory
 import json
 import os
+from urllib.parse import unquote
 
 app = Flask(__name__)
+
+@app.route("/Images/<folder>/<path:filename>")
+def serve_image(folder, filename):
+    base_path = os.path.dirname(__file__)
+    # Ensure proper decoding of special characters like é
+    decoded_filename = unquote(filename)
+    return send_from_directory(os.path.join(base_path, "Images", folder), decoded_filename)
 
 @app.route("/")
 def index():
